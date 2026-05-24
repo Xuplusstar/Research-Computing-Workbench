@@ -1,0 +1,19 @@
+{
+  "task_name": "demo_optical_geometry",
+  "description": "Compute basic optical design metrics for a simple imaging lens.",
+  "output_dir": "outputs/demo",
+  "database_path": "outputs/rcw.sqlite",
+  "optics": {
+    "focal_length_mm": 50.0,
+    "aperture_diameter_mm": 25.0,
+    "field_angle_deg": 7.5,
+    "wavelength_nm": 550.0,
+    "spot_points_mm": [
+      [0.000, 0.000],
+      [0.010, -0.012],
+      [-0.008, 0.009],
+      [0.014, 0.004]
+    ]
+  }
+}
+
